@@ -218,7 +218,7 @@ gitanimals-buddy/
 
 ## GitAnimals
 
-[GitAnimals](https://gitanimals.org)는 GitHub 활동으로 펫을 수집하고 성장시키는 서비스입니다.
+[GitAnimals](https://gitanimals.org?utm_source=github&utm_medium=readme&utm_campaign=gitanimals-buddy)는 GitHub 활동으로 펫을 수집하고 성장시키는 서비스입니다.
 
 - 커밋 30회마다 새 펫 뽑기
 - contribution이 펫 레벨을 올림
